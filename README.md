@@ -1,4 +1,4 @@
-# Mangrove_2026
+# MTM-3m: Annual Mangrove Mapping Workflow
 
 This repository contains the code used to produce annual 3 m land cover maps and estimate mangrove area at seven coastal sites in Indonesia, Vietnam, and the Philippines from 2018 to 2025.
 
